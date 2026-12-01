@@ -1,4 +1,3 @@
-package array;
 
 import java.util.Arrays;
 import java.util.stream.IntStream;
@@ -51,4 +50,3 @@ public class MergeSortedArray {
 		Arrays.stream(sol.mergeArrayWithStream(arr1, arr2)).forEach(System.out::println);
 	}
 }
-

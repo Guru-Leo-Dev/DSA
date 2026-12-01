@@ -1,4 +1,3 @@
-package array;
 
 import java.util.Arrays;
 
@@ -9,6 +8,7 @@ class MaxNumberMultiplesSolution {
 
 	}
 }
+
 public class MaxNumberMultiples {
 	public static void main(String[] arg) {
 		MaxNumberMultiplesSolution sol = new MaxNumberMultiplesSolution();

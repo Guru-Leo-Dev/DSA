@@ -1,4 +1,3 @@
-package array;
 
 import java.util.Arrays;
 import java.util.Comparator;
@@ -6,8 +5,7 @@ import java.util.Comparator;
 class SecondLargestWordSolution {
 	int SecondLargestCount(String s) {
 		return Arrays.stream(s.split("\\s+")).map(String::length).distinct().sorted(Comparator.reverseOrder()).skip(1)
-				.findFirst()
-				.orElse(0);
+				.findFirst().orElse(0);
 	}
 
 	String SecondLargestWord(String s) {

@@ -1,4 +1,3 @@
-package array;
 
 import java.util.Arrays;
 
@@ -19,6 +18,7 @@ class LongestRepeatingSolution {
 		}
 		return result;
 	}
+
 	int[] longestRepeating(String word, String queryChars, int[] queryIndicies) {
 		int length = queryIndicies.length;
 		int[] result = new int[length];
@@ -33,6 +33,7 @@ class LongestRepeatingSolution {
 		return result;
 	}
 }
+
 public class LongestRepeating {
 
 	public static void main(String[] arg) {

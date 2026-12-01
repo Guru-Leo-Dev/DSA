@@ -1,4 +1,3 @@
-package array;
 
 import java.util.ArrayList;
 import java.util.Comparator;
@@ -29,6 +28,7 @@ class maxProductSolution {
 		return nums.get(0) * nums.get(1);
 	}
 }
+
 public class maxProduct {
 
 	public static void main(String[] arg) {
